@@ -1,6 +1,12 @@
-# 🛍️ VIRELLO
+<h1 align="center">🛍️ VIRELLO</h1>
 
-### Modern E-Commerce Web Application Built with React & Vite
+<p align="center">
+Modern E-Commerce Web Application Built with React & Vite
+</p>
+
+<p align="center">
+Responsive • Shopping Cart • Wishlist • Dark Mode • Modern UI
+</p>
 
 A modern and responsive e-commerce web application built with **React** and **Vite**. VIRELLO delivers a clean, intuitive shopping experience through a premium user interface, responsive layouts, client-side routing, and seamless cart management.
 
@@ -75,7 +81,7 @@ src/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/virello.git
+git clone https://github.com/Pradhiba-05/Virello-E-Commerce
 ```
 
 Navigate to the project directory
@@ -102,6 +108,10 @@ Create a production build
 npm run build
 ```
 
+
+🔗 **Live Demo:** https://virello-e-commerce.vercel.app/
+
+
 ## Future Enhancements
 
 - User Authentication
@@ -113,13 +123,15 @@ npm run build
 - Product Recommendation System
 
 
-## Author
-
-**Pradhiba S**
-
-Artificial Intelligence & Data Science Student
-
-
 ##  License
 
-This project is intended for educational and Learning purposes.
+This project was developed for educational purposes and to showcase modern frontend development skills.
+
+
+<div align="center">
+
+### ✨ Thank you for visiting!
+
+Designed & Developed with ❤️ by **Pradhiba S**
+
+</div>
