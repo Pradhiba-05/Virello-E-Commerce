@@ -1,10 +1,6 @@
 <h1 align="center">🛍️ VIRELLO</h1>
 
 <p align="center">
-Modern E-Commerce Web Application Built with React & Vite
-</p>
-
-<p align="center">
 Responsive • Shopping Cart • Wishlist • Dark Mode • Modern UI
 </p>
 
@@ -13,7 +9,7 @@ A modern and responsive e-commerce web application built with **React** and **Vi
 Designed with a focus on performance, usability, and modern frontend development practices, the project demonstrates the implementation of essential e-commerce features in a scalable React application.
 
 
-## ✨ Features
+##  Features
 
 - Responsive and modern user interface
 - Product catalog with category browsing
