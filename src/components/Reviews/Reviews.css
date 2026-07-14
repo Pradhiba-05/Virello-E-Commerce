@@ -1,0 +1,47 @@
+.reviews{
+    padding:80px 8%;
+    background:#f8f9fc;
+}
+
+.reviews h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.review-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+}
+
+.rating{
+    color:#FFD700;
+    font-size:22px;
+    margin:15px 0;
+}
+.dark .reviews{
+    background:#111827;
+}
+
+.dark .review-card{
+    background:#1F2937;
+    color:#F9FAFB;
+}
+
+.dark .reviewl-card p,
+.dark .review-card h3{
+    color:#F9FAFB;
+}

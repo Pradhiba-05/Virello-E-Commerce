@@ -1,0 +1,15 @@
+.featured{
+    padding:80px 8%;
+}
+
+.featured h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}

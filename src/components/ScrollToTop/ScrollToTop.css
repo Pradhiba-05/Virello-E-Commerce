@@ -1,0 +1,21 @@
+.scroll-top{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:#6C63FF;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+    transition:.3s;
+    z-index:1000;
+}
+
+.scroll-top:hover{
+    transform:scale(1.1);
+    background:#5548d9;
+}

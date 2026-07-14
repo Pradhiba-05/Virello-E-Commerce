@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+@import "./styles/theme.css";
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#F8FAFC;
+    color:#1F2937;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ===== DARK MODE ===== */
+
+.dark{
+    background:#111827;
+    color:#F9FAFB;
+    min-height:100vh;
+}
+
+.dark .navbar{
+    background:#1F2937;
+}
+
+.dark .hero{
+    background:#111827;
+}
+
+.dark .category-card,
+.dark .product-card,
+.dark .footer,
+.dark .cart,
+.dark .checkout,
+.dark .order-summary,
+.dark .customer-details,
+.dark .contact,
+.dark .about{
+    background:#1F2937;
+    color:#F9FAFB;
+}
+
+.dark a{
+    color:white;
+}

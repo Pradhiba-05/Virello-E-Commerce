@@ -1,0 +1,364 @@
+@media (max-width: 768px){
+
+.hero{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 8%;
+    min-height:90vh;
+    overflow:hidden;
+
+    background:linear-gradient(
+        135deg,
+        #f8f9ff,
+        #eef2ff,
+        #ffffff
+    );
+}
+
+.hero-left h1{
+    font-size:38px;
+}
+
+.hero-right img{
+    width:280px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:90vh;
+    padding:60px 8%;
+    background: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 50%, #F5F3FF 100%);
+}
+
+.hero-left{
+    width:50%;
+}
+
+.hero-tag{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:30px;
+    background:#EEE9FF;
+    color:var(--primary);
+    font-weight:600;
+}
+
+.hero-left h1{
+    font-size:64px;
+    line-height:75px;
+    margin:25px 0;
+    color:var(--dark);
+}
+
+.hero-left span{
+    color:var(--primary);
+}
+
+.hero-desc{
+    color:var(--gray);
+    line-height:30px;
+    font-size:18px;
+    width:85%;
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.explore-btn{
+    padding:14px 28px;
+    border:2px solid var(--primary);
+    border-radius:50px;
+    background:white;
+    color:var(--primary);
+    cursor:pointer;
+    font-size:16px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    transition:.3s;
+}
+
+.shop-btn,
+.explore-btn{
+
+transition:.35s;
+
+}
+
+.shop-btn:hover,
+.explore-btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(108,99,255,.35);
+
+}
+
+.hero-right{
+    width:45%;
+    display:flex;
+    justify-content:center;
+    position:relative;
+}
+
+.hero-right img{
+    width:420px;
+    z-index:2;
+    animation:floatImage 5s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-15px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+}
+
+.one{
+    width:420px;
+    height:420px;
+    background:#EEE9FF;
+}
+
+.two{
+    width:280px;
+    height:280px;
+    background:#D8B4FE;
+    opacity:.4;
+    top:50px;
+    left:60px;
+}
+
+
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#C4B5FD;
+    border-radius:50%;
+    filter:blur(120px);
+    top:-80px;
+    left:-100px;
+    opacity:.35;
+    z-index:0;
+}
+
+.hero{
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-left,
+.hero-right{
+    position:relative;
+    z-index:2;
+}
+/* Floating Circles */
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:280px;
+
+height:280px;
+
+background:#6C63FF;
+
+opacity:.08;
+
+border-radius:50%;
+
+top:-80px;
+
+left:-80px;
+
+animation:float1 8s infinite ease-in-out;
+
+}
+
+.hero::after{
+
+content:"";
+
+position:absolute;
+
+width:220px;
+
+height:220px;
+
+background:#7C3AED;
+
+opacity:.08;
+
+border-radius:50%;
+
+bottom:-70px;
+
+right:-70px;
+
+animation:float2 10s infinite ease-in-out;
+
+}
+@keyframes float1{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(40px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@keyframes float2{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-35px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+.hero-left{
+
+animation:slideLeft 1s ease;
+
+z-index:2;
+
+}
+
+.hero-right{
+
+animation:slideRight 1s ease;
+
+z-index:2;
+
+}
+@keyframes slideLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes slideRight{
+
+from{
+
+opacity:0;
+
+transform:translateX(60px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+.dark .hero{
+    background:#111827;
+    color:#F9FAFB;
+}
+
+.dark .hero h1{
+    color:#FFFFFF;
+}
+
+.dark .hero h1 span{
+    color:#8B5CF6;
+}
+
+.dark .hero-desc{
+    color:#D1D5DB;
+}
+
+.dark .hero-tag{
+    background:#312E81;
+    color:#E0E7FF;
+}
+
+.dark .circle.one{
+    background:#4F46E5;
+}
+
+.dark .circle.two{
+    background:#7C3AED;
+}
+.hero h1{
+    font-size:clamp(2.8rem,6vw,5rem);
+    line-height:1.2;
+    margin-bottom:20px;
+}
